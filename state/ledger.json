@@ -10,7 +10,7 @@
     "8": {
       "caption_sha256": "bef3eebbbedcbe33d9781a87e622f5473f131471de64fa2d3e47b87d04507667",
       "container_id": "18119077979016138",
-      "status": "container_created"
+      "status": "publish_intent"
     }
   }
 }
